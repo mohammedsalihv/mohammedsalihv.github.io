@@ -1,0 +1,104 @@
+{
+  "name": "Salvix",
+  "intro": "Mohammed Salih V · Abu Dhabi, UAE",
+  "bio": [
+    "I’m an IT Engineer at Canadian Medical Center (Group) in Abu Dhabi. I work across network administration, Windows infrastructure and end-user support.",
+    "I also build web applications with React, Node.js and MongoDB. Writing software helps me automate routine IT work."
+  ],
+  "skills": [
+    {
+      "title": "Full-stack development",
+      "tools": ["JavaScript", "React", "Node.js", "Express", "MongoDB"],
+      "body": "Explore the MERN architecture and inspect the static profile response."
+    },
+    {
+      "title": "Networks & security",
+      "tools": ["Cisco routing & switching", "VLANs", "VPN", "Fortinet", "Check Point", "SD-WAN"],
+      "body": "I work with Cisco routers and switches, virtual networks and firewalls. The routing demo shows how a connection changes when an uplink fails."
+    },
+    {
+      "title": "Systems administration",
+      "tools": ["Windows Server", "Active Directory", "VMware ESXi", "Microsoft 365", "DNS", "Cloud infrastructure"],
+      "body": "My systems work spans identity, virtualization and cloud services. In the live demo, compare response time with HTTP status to distinguish a slow service from a failed request."
+    },
+    {
+      "title": "IT support",
+      "tools": ["Hardware support", "Software installation", "Microsoft Office", "Printer support", "Troubleshooting"],
+      "body": "I help users resolve hardware, software and connectivity issues. Try isolating a network outage in the simulator, then restore a link and verify the connection."
+    }
+  ],
+  "experience": [
+    {
+      "role": "IT Engineer",
+      "employer": "Canadian Medical Center (Group)",
+      "period": "Sep 2025 – Present",
+      "location": "Abu Dhabi, UAE · On-site",
+      "summary": "I support the systems, networks and business applications that staff use across a healthcare environment.",
+      "highlights": [
+        "Manage staff accounts and access permissions in Active Directory.",
+        "Support VMware virtual machines and troubleshoot issues affecting the services they host.",
+        "Administer VLANs and investigate connectivity issues between devices and network services.",
+        "Support firewall and endpoint security controls across the network and staff computers.",
+        "Install and troubleshoot Microsoft Office and enterprise applications used in healthcare operations.",
+        "Support CCTV systems and investigate camera connectivity issues."
+      ]
+    },
+    {
+      "role": "Senior System Engineer",
+      "employer": "Aerial Telecom Solutions",
+      "period": "Jul 2024 – Sep 2025",
+      "location": "Thrissur, Kerala, India · On-site",
+      "summary": "I supported on-site users and investigated issues across workstations, printers and network services.",
+      "highlights": [
+        "Diagnosed TCP/IP connectivity issues and checked DNS resolution when users could not reach a service by name.",
+        "Installed desktop software and helped staff resolve Microsoft Office issues.",
+        "Troubleshot workstation hardware and printer faults, including problems reaching network printers."
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "employer": "Brototype",
+      "period": "Jan 2024 – Aug 2025",
+      "location": "Malappuram, Kerala, India · Remote",
+      "summary": "I developed full-stack web applications with React, Node.js, Express and MongoDB.",
+      "highlights": [
+        "Built responsive interfaces with React, JavaScript, TypeScript and Tailwind CSS.",
+        "Managed application state with Redux and connected screens to APIs using Axios.",
+        "Developed Express routes in Node.js to read and update MongoDB records.",
+        "Used Git and GitHub to track changes and collaborate on fixes."
+      ]
+    },
+    {
+      "role": "System Engineer",
+      "employer": "Precision Infomatic (M) Private Limited",
+      "period": "Jul 2022 – Jun 2024",
+      "location": "Trivandrum, Kerala, India · On-site",
+      "summary": "I provided on-site help desk support and handled routine system and network administration.",
+      "highlights": [
+        "Managed user accounts and helped staff resolve sign-in and access issues.",
+        "Checked DHCP address assignments when workstations could not connect to the network.",
+        "Installed software and diagnosed computer hardware and printer problems."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "IT Networking & Hardware",
+      "institution": "EYS IT Solutions",
+      "period": "Jun 2021 – Jun 2022",
+      "description": "CCNA and MCSE coursework, hardware support and network administration."
+    },
+    {
+      "title": "Bachelor’s degree",
+      "institution": "Safa Arts & Science College, Pookattiri",
+      "period": "Jun 2018 – Mar 2021"
+    }
+  ],
+  "certifications": [
+    {"title": "Cybersecurity 3.0", "institution": "Fortinet", "period": "Issued Feb 2026"},
+    {"title": "Cisco Certified Network Associate (CCNA)", "institution": "Cisco", "period": "Sep 2025 – Sep 2028"},
+    {"title": "Full Stack Developer", "institution": "Simplilearn", "period": "Issued Jul 2025"},
+    {"title": "Implementation and Management of IT Infrastructure", "institution": "Bharat Electronics Limited", "period": "Issued Nov 2024"},
+    {"title": "Google IT Support Professional Certificate", "institution": "Google", "period": "Issued Aug 2024"}
+  ]
+}
