@@ -8,15 +8,17 @@
   "skills": [
     {
       "title": "Software development",
-      "tools": ["Web", "Mobile", "Desktop", "API design", "Databases", "Debugging"],
+      "tools": ["Web", "Mobile", "Desktop", "Architecture", "Design patterns", "API design", "Databases", "Debugging"],
       "catalog": {
+        "Software architecture": ["Clean Architecture", "Model–View–Controller (MVC)", "Microservices"],
+        "Design patterns & techniques": ["Repository pattern", "Dependency injection (DI)"],
         "Languages": ["JavaScript", "TypeScript", "Python", "Java", "C", "C++", "C#", "PHP", "Rust", "Swift", "SQL", "PowerShell", "Bash", "R"],
         "Frontend & design": ["HTML5", "CSS3", "React", "Next.js", "Angular", "Vue.js", "Tailwind CSS", "Bootstrap", "Redux", "jQuery", "Three.js", "GSAP", "Material UI", "Framer Motion", "Figma"],
-        "Backend & APIs": ["Node.js", "Express.js", "Flask", "FastAPI", "Laravel", "Spring Boot", "ASP.NET Core", "NestJS", "REST APIs", "GraphQL", "WebSockets", "Microservices", "JWT & OAuth", "WordPress", "Firebase"],
+        "Backend & APIs": ["Node.js", "Express.js", "Flask", "FastAPI", "Laravel", "Spring Boot", "ASP.NET Core", "NestJS", "REST APIs", "GraphQL", "WebSockets", "JWT & OAuth", "WordPress", "Firebase"],
         "Databases & storage": ["MongoDB", "MySQL", "PostgreSQL", "SQL Server", "Oracle Database", "SQLite", "Supabase", "Mongoose", "Prisma"],
         "Mobile & desktop": ["Flutter", "React Native", "Android development", "iOS development", "Electron", ".NET MAUI", "Progressive Web Apps", "Windows applications"]
       },
-      "body": "I build interfaces, connect them to APIs and work with the data behind them. When a feature breaks, I trace the request across those layers to find the cause."
+      "body": "I use MVC to organize the web layer and Clean Architecture to keep business rules independent of frameworks. With the Repository pattern and dependency injection, I can test those rules without connecting to a live database."
     },
     {
       "title": "Networks & security",
