@@ -3,28 +3,66 @@
   "intro": "Mohammed Salih V · Abu Dhabi, UAE",
   "bio": [
     "I’m an IT Engineer at Canadian Medical Center (Group) in Abu Dhabi. I work across network administration, Windows infrastructure and end-user support.",
-    "I also build web applications with React, Node.js and MongoDB. Writing software helps me automate routine IT work."
+    "I build and support software across languages and frameworks. I use AI tools to investigate bugs, write code and automate routine IT work. I also handle deployment, hosting and support after release."
   ],
   "skills": [
     {
-      "title": "Full-stack development",
-      "tools": ["JavaScript", "React", "Node.js", "Express", "MongoDB"],
-      "body": "Explore the MERN architecture and inspect the static profile response."
+      "title": "Software development",
+      "tools": ["Web", "Mobile", "Desktop", "API design", "Databases", "Debugging"],
+      "catalog": {
+        "Languages": ["JavaScript", "TypeScript", "Python", "Java", "C", "C++", "C#", "PHP", "Rust", "Swift", "SQL", "PowerShell", "Bash", "R"],
+        "Frontend & design": ["HTML5", "CSS3", "React", "Next.js", "Angular", "Vue.js", "Tailwind CSS", "Bootstrap", "Redux", "jQuery", "Three.js", "GSAP", "Material UI", "Framer Motion", "Figma"],
+        "Backend & APIs": ["Node.js", "Express.js", "Flask", "FastAPI", "Laravel", "Spring Boot", "ASP.NET Core", "NestJS", "REST APIs", "GraphQL", "WebSockets", "Microservices", "JWT & OAuth", "WordPress", "Firebase"],
+        "Databases & storage": ["MongoDB", "MySQL", "PostgreSQL", "SQL Server", "Oracle Database", "SQLite", "Supabase", "Mongoose", "Prisma"],
+        "Mobile & desktop": ["Flutter", "React Native", "Android development", "iOS development", "Electron", ".NET MAUI", "Progressive Web Apps", "Windows applications"]
+      },
+      "body": "I build interfaces, connect them to APIs and work with the data behind them. When a feature breaks, I trace the request across those layers to find the cause."
     },
     {
       "title": "Networks & security",
       "tools": ["Cisco routing & switching", "VLANs", "VPN", "Fortinet", "Check Point", "SD-WAN"],
+      "catalog": {
+        "Routing & security": ["Cisco", "Fortinet", "Check Point", "Sophos", "VLAN", "VPN", "SD-WAN", "DHCP & DNS", "Firewall administration", "Network monitoring"]
+      },
       "body": "I work with Cisco routers and switches, virtual networks and firewalls. The routing demo shows how a connection changes when an uplink fails."
     },
     {
       "title": "Systems administration",
       "tools": ["Windows Server", "Active Directory", "VMware ESXi", "Microsoft 365", "DNS", "Cloud infrastructure"],
+      "catalog": {
+        "Servers & identity": ["Windows Server", "Active Directory", "Microsoft 365", "Microsoft Entra ID", "VMware ESXi", "Hyper-V", "Linux servers", "System administration"]
+      },
       "body": "My systems work spans identity, virtualization and cloud services. In the live demo, compare response time with HTTP status to distinguish a slow service from a failed request."
     },
     {
       "title": "IT support",
       "tools": ["Hardware support", "Software installation", "Microsoft Office", "Printer support", "Troubleshooting"],
+      "catalog": {
+        "Service continuity": ["Backup & recovery", "Endpoint security", "IT support", "Hardware support", "Software installation", "Printer support", "Troubleshooting"]
+      },
       "body": "I help users resolve hardware, software and connectivity issues. Try isolating a network outage in the simulator, then restore a link and verify the connection."
+    },
+    {
+      "title": "AI-assisted development",
+      "tools": ["ChatGPT", "Codex", "Code review", "Debugging", "Test cases"],
+      "catalog": {
+        "AI assistants": ["ChatGPT", "Claude", "Google Gemini", "Perplexity", "DeepSeek", "Grok", "Microsoft Copilot", "NotebookLM"],
+        "AI development tools": ["OpenAI Codex", "Claude Code", "GitHub Copilot", "Cursor", "Windsurf", "Lovable", "Bolt.new", "v0", "Replit", "Google AI Studio"],
+        "Models & integration": ["Ollama", "Hugging Face", "OpenAI API", "LangChain", "AI agents", "Prompt engineering", "RAG", "MCP"],
+        "Workflow automation": ["n8n", "Make", "Zapier", "Power Automate"]
+      },
+      "body": "I use AI tools to compare approaches and investigate bugs. For a mobile gesture issue, I can reproduce the swipe, review the event handling and test whether the fix preserves both scrolling and rotation."
+    },
+    {
+      "title": "Software delivery",
+      "tools": ["VS Code", "Git", "GitHub", "Deployment", "Hosting", "Application support"],
+      "catalog": {
+        "Development tools": ["VS Code", "Visual Studio", "Git", "GitHub", "GitLab", "Bitbucket", "Android Studio", "IntelliJ IDEA", "npm", "Vite", "Webpack", "Notion"],
+        "Testing & debugging": ["Postman", "Swagger", "Chrome DevTools", "Selenium", "Cypress"],
+        "Cloud & automation": ["AWS", "Microsoft Azure", "Google Cloud", "Docker", "Kubernetes", "Jenkins", "GitHub Actions", "CI/CD", "Terraform", "Ansible"],
+        "Hosting & deployment": ["Nginx", "Apache", "IIS", "cPanel", "Vercel", "Netlify", "Render", "Cloudflare", "VPS hosting", "Domain & DNS management", "SSL/TLS"]
+      },
+      "body": "I track changes in Git, build the application and deploy it to its host. After release, I check that the live version loads correctly and investigate issues users report."
     }
   ],
   "experience": [
@@ -60,7 +98,7 @@
       "employer": "Brototype",
       "period": "Jan 2024 – Aug 2025",
       "location": "Malappuram, Kerala, India · Remote",
-      "summary": "I developed full-stack web applications with React, Node.js, Express and MongoDB.",
+      "summary": "I built full-stack web applications, connecting responsive interfaces to APIs and databases.",
       "highlights": [
         "Built responsive interfaces with React, JavaScript, TypeScript and Tailwind CSS.",
         "Managed application state with Redux and connected screens to APIs using Axios.",
