@@ -2,8 +2,8 @@
   "name": "Salvix",
   "intro": "Mohammed Salih V · Abu Dhabi, UAE",
   "bio": [
-    "I’m an IT Engineer at Canadian Medical Center (Group) in Abu Dhabi. I work across network administration, Windows infrastructure and end-user support.",
-    "I build and support software across languages and frameworks. I use AI tools to investigate bugs, write code and automate routine IT work. I also handle deployment, hosting and support after release."
+    "IT Engineer at Canadian Medical Center (Group) in Abu Dhabi, responsible for network administration, Windows infrastructure and day-to-day support for healthcare staff.",
+    "Salih also builds, deploys and supports web applications. AI tools help trace bugs, review code and automate routine IT tasks."
   ],
   "skills": [
     {
@@ -18,7 +18,7 @@
         "Databases & storage": ["MongoDB", "MySQL", "PostgreSQL", "SQL Server", "Oracle Database", "SQLite", "Supabase", "Mongoose", "Prisma"],
         "Mobile & desktop": ["Flutter", "React Native", "Android development", "iOS development", "Electron", ".NET MAUI", "Progressive Web Apps", "Windows applications"]
       },
-      "body": "I use MVC to organize the web layer and Clean Architecture to keep business rules independent of frameworks. With the Repository pattern and dependency injection, I can test those rules without connecting to a live database."
+      "body": "MVC organizes the web layer. Clean Architecture keeps business rules independent of the framework. Combining the Repository pattern with dependency injection makes those rules testable without a live database."
     },
     {
       "title": "Networks & security",
@@ -26,7 +26,7 @@
       "catalog": {
         "Routing & security": ["Cisco", "Fortinet", "Check Point", "Sophos", "VLAN", "VPN", "SD-WAN", "DHCP & DNS", "Firewall administration", "Network monitoring"]
       },
-      "body": "I work with Cisco routers and switches, virtual networks and firewalls. The routing demo shows how a connection changes when an uplink fails."
+      "body": "Cisco routers, switches and firewalls control how traffic moves between networks. Disable an uplink in the routing demo to see which path takes over."
     },
     {
       "title": "Systems administration",
@@ -34,7 +34,7 @@
       "catalog": {
         "Servers & identity": ["Windows Server", "Active Directory", "Microsoft 365", "Microsoft Entra ID", "VMware ESXi", "Hyper-V", "Linux servers", "System administration"]
       },
-      "body": "My systems work spans identity, virtualization and cloud services. In the live demo, compare response time with HTTP status to distinguish a slow service from a failed request."
+      "body": "Systems administration spans identity, virtualization and cloud services. Compare the HTTP status and response time in the demo to tell a slow request from a failed one."
     },
     {
       "title": "IT support",
@@ -42,7 +42,7 @@
       "catalog": {
         "Service continuity": ["Backup & recovery", "Endpoint security", "IT support", "Hardware support", "Software installation", "Printer support", "Troubleshooting"]
       },
-      "body": "I help users resolve hardware, software and connectivity issues. Try isolating a network outage in the simulator, then restore a link and verify the connection."
+      "body": "When a workstation loses connectivity, the first step is to isolate the fault. In the simulator, restore one link at a time and check when the workstation can reach its destination again."
     },
     {
       "title": "AI-assisted development",
@@ -53,7 +53,7 @@
         "Models & integration": ["Ollama", "Hugging Face", "OpenAI API", "LangChain", "AI agents", "Prompt engineering", "RAG", "MCP"],
         "Workflow automation": ["n8n", "Make", "Zapier", "Power Automate"]
       },
-      "body": "I use AI tools to compare approaches and investigate bugs. For a mobile gesture issue, I can reproduce the swipe, review the event handling and test whether the fix preserves both scrolling and rotation."
+      "body": "A swipe on a 3D model can rotate the scene when the visitor wants to scroll. AI tools help trace the gesture handling and suggest fixes. Testing both gestures on a phone verifies the result."
     },
     {
       "title": "Software delivery",
@@ -64,7 +64,7 @@
         "Cloud & automation": ["AWS", "Microsoft Azure", "Google Cloud", "Docker", "Kubernetes", "Jenkins", "GitHub Actions", "CI/CD", "Terraform", "Ansible"],
         "Hosting & deployment": ["Nginx", "Apache", "IIS", "cPanel", "Vercel", "Netlify", "Render", "Cloudflare", "VPS hosting", "Domain & DNS management", "SSL/TLS"]
       },
-      "body": "I track changes in Git, build the application and deploy it to its host. After release, I check that the live version loads correctly and investigate issues users report."
+      "body": "Each release starts with a change tracked in Git. After deployment, checks on the live site confirm that the application loads and its services respond. User reports guide further troubleshooting."
     }
   ],
   "experience": [
@@ -73,7 +73,7 @@
       "employer": "Canadian Medical Center (Group)",
       "period": "Sep 2025 – Present",
       "location": "Abu Dhabi, UAE · On-site",
-      "summary": "I support the systems, networks and business applications that staff use across a healthcare environment.",
+      "summary": "Maintain the networks, systems and business applications that healthcare staff rely on throughout the day.",
       "highlights": [
         "Manage staff accounts and access permissions in Active Directory.",
         "Support VMware virtual machines and troubleshoot issues affecting the services they host.",
@@ -88,7 +88,7 @@
       "employer": "Aerial Telecom Solutions",
       "period": "Jul 2024 – Sep 2025",
       "location": "Thrissur, Kerala, India · On-site",
-      "summary": "I supported on-site users and investigated issues across workstations, printers and network services.",
+      "summary": "Resolved on-site incidents affecting workstations, printers and network services.",
       "highlights": [
         "Diagnosed TCP/IP connectivity issues and checked DNS resolution when users could not reach a service by name.",
         "Installed desktop software and helped staff resolve Microsoft Office issues.",
@@ -100,7 +100,7 @@
       "employer": "Brototype",
       "period": "Jan 2024 – Aug 2025",
       "location": "Malappuram, Kerala, India · Remote",
-      "summary": "I built full-stack web applications, connecting responsive interfaces to APIs and databases.",
+      "summary": "Developed full-stack web applications connecting responsive interfaces to APIs and databases.",
       "highlights": [
         "Built responsive interfaces with React, JavaScript, TypeScript and Tailwind CSS.",
         "Managed application state with Redux and connected screens to APIs using Axios.",
@@ -113,7 +113,7 @@
       "employer": "Precision Infomatic (M) Private Limited",
       "period": "Jul 2022 – Jun 2024",
       "location": "Trivandrum, Kerala, India · On-site",
-      "summary": "I provided on-site help desk support and handled routine system and network administration.",
+      "summary": "Provided on-site help desk support and handled day-to-day system and network administration.",
       "highlights": [
         "Managed user accounts and helped staff resolve sign-in and access issues.",
         "Checked DHCP address assignments when workstations could not connect to the network.",
