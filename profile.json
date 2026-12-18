@@ -8,8 +8,15 @@
   "skills": [
     {
       "title": "Software development",
-      "tools": ["Web", "Mobile", "Desktop", "Architecture", "Design patterns", "API design", "Databases", "Debugging"],
+      "tools": ["Web", "Mobile", "Desktop", "Data structures", "Architecture", "Design patterns", "API design", "Databases", "Debugging"],
       "catalog": {
+        "Data structures": {
+          "Linear structures": ["Arrays", "Linked lists", "Stacks", "Queues", "Deques", "Circular buffers"],
+          "Hashing & sets": ["Hash tables", "Hash maps", "Hash sets", "Disjoint sets"],
+          "Trees & indexes": ["Binary search trees", "AVL trees", "Red-black trees", "B-trees", "Tries", "Segment trees", "Fenwick trees"],
+          "Priority structures": ["Min-heaps", "Max-heaps", "Priority queues"],
+          "Graphs": ["Directed graphs", "Undirected graphs", "Weighted graphs", "Edge lists", "Adjacency lists", "Adjacency matrices"]
+        },
         "Software architecture": ["Clean Architecture", "Model–View–Controller (MVC)", "Microservices"],
         "Design patterns & techniques": ["Repository pattern", "Dependency injection (DI)"],
         "Languages": ["JavaScript", "TypeScript", "Python", "Java", "C", "C++", "C#", "PHP", "Rust", "Swift", "SQL", "PowerShell", "Bash", "R"],
